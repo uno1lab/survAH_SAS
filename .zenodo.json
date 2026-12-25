@@ -1,0 +1,62 @@
+{
+  "title": "survAH for SAS: SAS macros for average hazard analysis",
+  "upload_type": "software",
+  "description": "<p>survAH for SAS is a SAS implementation of the R package survAH, developed by authors of the R package. It performs two-sample comparisons based on average hazard with survival weight (AHSW) or general censoring-free incidence rate (CFIR), unstratified or stratified, and fits regression models for average hazard with log or identity links.</p>",
+  "creators": [
+    {
+      "name": "Uno, Hajime",
+      "affiliation": "Dana-Farber Cancer Institute",
+      "orcid": "0000-0003-0622-8471"
+    },
+    {
+      "name": "Horiguchi, Miki",
+      "orcid": "0000-0002-9800-1954"
+    },
+    {
+      "name": "Qian, Zihan",
+      "orcid": "0009-0006-1050-1847"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Tramontano, Angela C.",
+      "type": "Other"
+    }
+  ],
+  "license": "gpl-3.0-only",
+  "access_right": "open",
+  "keywords": [
+    "SAS",
+    "survival analysis",
+    "average hazard",
+    "time-to-event data",
+    "clinical trials"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.uno1lab.com/survAH/",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.1002/sim.9651",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1093/biomtc/ujae037",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s10985-025-09671-0",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1002/sim.70056",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    }
+  ]
+}
