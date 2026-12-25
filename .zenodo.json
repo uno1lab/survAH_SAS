@@ -4,17 +4,19 @@
   "description": "<p>survAH for SAS is a SAS implementation of the R package survAH, developed by authors of the R package. It performs two-sample comparisons based on average hazard with survival weight (AHSW) or general censoring-free incidence rate (CFIR), unstratified or stratified, and fits regression models for average hazard with log or identity links.</p>",
   "creators": [
     {
-      "name": "Uno, Hajime",
-      "affiliation": "Dana-Farber Cancer Institute",
-      "orcid": "0000-0003-0622-8471"
-    },
-    {
       "name": "Horiguchi, Miki",
+      "affiliation": "Dana-Farber Cancer Institute",
       "orcid": "0000-0002-9800-1954"
     },
     {
       "name": "Qian, Zihan",
+      "affiliation": "Massachusetts General Hospital",
       "orcid": "0009-0006-1050-1847"
+    },
+    {
+      "name": "Uno, Hajime",
+      "affiliation": "Dana-Farber Cancer Institute",
+      "orcid": "0000-0003-0622-8471"
     }
   ],
   "contributors": [
