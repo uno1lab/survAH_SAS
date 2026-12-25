@@ -44,17 +44,12 @@ when `cens_covs=` is used in `%ahreg`.
 
 Set `HOME_PATH` to the full path of the repository folder.
 
-On Windows, for example:
+For example:
 
 ```sas
 %let HOME_PATH=C:/projects/survAH_SAS;
 ```
 
-On Linux or macOS, for example:
-
-```sas
-%let HOME_PATH=/home/user/survAH_SAS;
-```
 
 ### 3.3 Include the main file
 
