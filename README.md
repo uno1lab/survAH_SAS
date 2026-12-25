@@ -1,5 +1,7 @@
 # survAH for SAS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25620749.svg)](https://doi.org/10.5281/zenodo.25620749)
+
 ## 1. Overview
 
 survAH for SAS is a SAS implementation of the R package
