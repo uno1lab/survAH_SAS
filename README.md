@@ -6,8 +6,8 @@ survAH for SAS is a SAS implementation of the R package
 [survAH](https://www.uno1lab.com/survAH/), version 1.3.0, developed by
 authors of the R package.
 
-- **Version:** 1.0.0 (2026-12-23)
-- **Based on:** R package survAH 1.3.0 (2026-12-11)
+- **Version:** 1.0.0
+- **Based on:** R package survAH 1.3.0 
 - **R package website:** <https://www.uno1lab.com/survAH/>
 
 The survAH package performs two-sample comparisons based on average hazard
