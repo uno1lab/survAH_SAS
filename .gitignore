@@ -1,0 +1,7 @@
+# SAS batch output, e.g. from
+#   sas examples/start_here.sas -log examples/ -print examples/
+*.log
+*.lst
+
+# macOS Finder metadata
+.DS_Store
