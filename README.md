@@ -5,23 +5,23 @@
 ## 1. Overview
 
 survAH for SAS is a SAS implementation of the R package
-[survAH](https://www.uno1lab.com/survAH/), version 1.3.0, developed by
+[survAH](https://www.uno1lab.com/survAH/), version 1.3.1, developed by
 authors of the R package.
 
-- **Version:** 1.0.0
-- **Based on:** R package survAH 1.3.0 
+- **Version:** 1.0.1
+- **Based on:** R package survAH 1.3.1 
 - **R package website:** <https://www.uno1lab.com/survAH/>
 
-The survAH package performs two-sample comparisons based on average hazard
-with survival weight (AHSW) or general censoring-free incidence rate (CFIR).
-The SAS version also fits regression models for average hazard with log or
-identity links.
+The survAH package performs one-sample estimation, two-sample
+comparisons (with or without stratification), and regression analysis
+based on the average hazard with survival weight (AHSW), also called the
+general censoring-free incidence rate (CFIR).
 
 ## 2. Developers
 
-- Hajime Uno (author), email: <huno@ds.dfci.harvard.edu>
 - Miki Horiguchi (author, maintainer)
 - Zihan Qian (author)
+- Hajime Uno (author), email: <huno@ds.dfci.harvard.edu>
 - Angela C. Tramontano (contributor)
 
 ## 3. Getting started
@@ -103,7 +103,7 @@ sas examples/start_here.sas -log examples/ -print examples/
 
 This is a modified SAS port of the R package [survAH](https://www.uno1lab.com/survAH/),
 by Hajime Uno, Miki Horiguchi, and Zihan Qian. This SAS code was translated
-and modified from the R code of survAH 1.3.0.
+and modified from the R code of survAH 1.3.1.
 This port is distributed under GNU GPL version 3, with permission from the
 authors of the R package survAH; see [LICENSE](LICENSE).
 

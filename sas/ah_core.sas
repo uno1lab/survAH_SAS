@@ -64,11 +64,14 @@
   /* Empty event sums are zero, even when Fbar = 0. */
   start _survah_var4strata(x,d,itau,Fbar,Rbar,vU,vQ);
     run _survah_process(x,d,itau,grid,S,R,dH,G);
+    k=nrow(grid);
     vU=0; vQ=0; ev=loc(dH^=0);
     if ncol(ev)>0 then do;
       h=dH[ev]; g=G[ev]; rj=R[ev];
-      vU=sum(h#(1/Rbar-Fbar#rj/(Rbar##2))##2/g);
-      vQ=sum(h#(1/Fbar-rj/Rbar)##2/g);
+
+      /* S[k] and R[k] are S(tau) and R(tau) of this stratum. */
+      vU=sum(h#(S[k]/Rbar+Fbar#(R[k]-rj)/(Rbar##2))##2/g);
+      vQ=sum(h#(S[k]/Fbar+(R[k]-rj)/Rbar)##2/g);
     end;
   finish;
 
